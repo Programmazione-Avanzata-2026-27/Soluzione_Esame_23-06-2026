@@ -27,11 +27,11 @@ Si consideri il database `yelp_reduced.sql`, contenente informazioni su attivit�
 -----
 
 ## Materiale Fornito
-Il repository Soluzione_Esame_23-06-2026 è organizzato con la struttura ad albero mostrata di seguito e contiene tutto il necessario 
+Il repository Esame_23-06-2026 è organizzato con la struttura ad albero mostrata di seguito e contiene tutto il necessario 
 per svolgere l'esame:
 
 ```code
-Soluzione_Esame_23-06-2026/
+Esame_23-06-2026/
 ├── database/
 │   ├── __init__.py
 |   ├── connector.cnf 
